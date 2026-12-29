@@ -52,12 +52,15 @@ a:focus-visible,video:focus-visible{outline:4px solid #ffd84d;outline-offset:4px
 
 .more{position:relative;z-index:1;padding:8vh 0 6vh}
 .pile{display:grid;grid-template-columns:repeat(6,1fr);gap:3.6vw;margin-top:5vh;align-items:start}
-.pile a{display:block;grid-column:span 2;background:var(--paper);color:var(--ink);text-decoration:none;padding:14px 14px 20px;box-shadow:0 3px 3px #0008,0 26px 44px #0009;transition:transform .25s}
-.pile a:nth-child(3n+1){transform:rotate(-2deg)}
-.pile a:nth-child(3n+2){transform:rotate(1.4deg) translateY(3vh)}
-.pile a:nth-child(3n){transform:rotate(-1deg)}
+.pile>*{display:block;grid-column:span 2;background:var(--paper);color:var(--ink);text-decoration:none;padding:14px 14px 20px;box-shadow:0 3px 3px #0008,0 26px 44px #0009;transition:transform .25s}
+.pile>*:nth-child(3n+1){transform:rotate(-2deg)}
+.pile>*:nth-child(3n+2){transform:rotate(1.4deg) translateY(3vh)}
+.pile>*:nth-child(3n){transform:rotate(-1deg)}
 .pile a:hover{transform:rotate(0) scale(1.03)}
 .pile img{display:block;width:100%;height:auto;aspect-ratio:1/1.05;object-fit:cover}
+.shop{padding-top:12vh}
+.shop .pile{row-gap:7vh}
+.shop .pile img{aspect-ratio:3/2}
 .pile h3{font-size:clamp(28px,2.6vw,46px);line-height:.95;letter-spacing:-.035em;margin:.55em 0 .3em}
 .pile p{font-size:clamp(20px,1.5vw,25px);line-height:1.3}
 .pile .page{grid-column:span 3;background:#ffd84d;padding:30px 26px 34px}
@@ -84,8 +87,8 @@ a:focus-visible,video:focus-visible{outline:4px solid #ffd84d;outline-offset:4px
   .work:nth-of-type(even) .print{order:0}
   .print img{max-height:58vh}
   .pile{grid-template-columns:1fr 1fr;gap:30px 24px}
-  .pile a:nth-child(n){grid-column:auto;transform:rotate(-1deg)}
-  .pile a:nth-child(even){transform:rotate(1.2deg)}
+  .pile>*:nth-child(n){grid-column:auto;transform:rotate(-1deg)}
+  .pile>*:nth-child(even){transform:rotate(1.2deg)}
 }
 @media(max-width:560px){
   .pile{grid-template-columns:1fr;gap:34px}
@@ -171,6 +174,21 @@ a:focus-visible,video:focus-visible{outline:4px solid #ffd84d;outline-offset:4px
       <a href="https://youtube.com/shorts/DV3HssU50Aw"><img src="img/town.webp" alt="Three cartoon people in a small town, each one smaller than the last" width="720" height="830" loading="lazy"><h3>Every lie makes you smaller</h3><p>In this town, you can see who lied.</p></a>
       <a class="page" href="https://dev.to/mgabr55/my-test-passed-twice-before-it-tested-the-right-thing-2o6g"><q>My test passed twice before it tested the right thing</q><p>Article on DEV, written with AI</p></a>
       <a class="page" href="https://dev.to/mgabr55/i-told-claude-never-push-without-asking-me-then-a-commit-message-set-off-the-alarm-c5b"><q>I told Claude: never push without asking me</q><p>Article on DEV, written with AI</p></a>
+    </div>
+  </div>
+
+  <div class="more shop">
+    <h2>From the workshop</h2>
+    <div class="pile">
+      <div><img src="img/editor.webp" alt="A wide green valley with trees and small houses in the editor" width="720" height="480" loading="lazy"><h3>3D world editor</h3><p>Made for Windows, with my own renderer: land, objects, lights and baked shadows. A friend's engine was my reference.</p></div>
+      <div><img src="img/selvor.webp" alt="A dark window with a list of projects, each one started or paused" width="720" height="480" loading="lazy"><h3>SELVOR</h3><p>One board for people and AI workers, with roles, approvals and a record of who did what. In development.</p></div>
+      <div><img src="img/portal.webp" alt="Home page of the Eclipse game website" width="720" height="480" loading="lazy"><h3>Website for Eclipse</h3><p>Rankings, news, shop and a staff area. Two people buy the same character at once? One wins, and the seller is paid once.</p></div>
+      <div><img src="img/koshary.webp" alt="A cook fills a bowl on a phone screen, next to a screen with three stars" width="720" height="480" loading="lazy"><h3>Koshary Corner</h3><p>A one-finger web game about Egypt's favourite bowl. Hold to pour, let go at the line. Arabic and English.</p></div>
+      <div><img src="img/figure.webp" alt="A robot picture next to the grey 3D figure made from it" width="720" height="480" loading="lazy"><h3>Picture in, 3D out</h3><p>Turns a drawing into a 3D figure on my own PC. Simple figures work. Detailed ones still come out broken.</p></div>
+      <a href="https://answerlift.answerlift-hq.workers.dev"><img src="img/answer.webp" alt="AnswerLift asks: when people ask AI for the best in your market, does your name come up?" width="720" height="480" loading="lazy"><h3>AnswerLift</h3><p>Does AI name your business when people ask for the best one? Type it in and see. Free.</p></a>
+      <a href="https://youtu.be/BIeaxkLUnBs"><img src="img/hole.webp" alt="A black hole swallows a toy city" width="720" height="480" loading="lazy"><h3>SimSmash</h3><p>A black hole against a city, a mountain and three pyramids. Short films with real physics.</p></a>
+      <a href="https://www.youtube.com/@SleepyFables-h8g"><img src="img/sleepy.webp" alt="A yellow moon and three stars on a night blue sky" width="720" height="480" loading="lazy"><h3>Sleepy Fables</h3><p>Quiet bedtime stories in several languages, for grown-ups who can't sleep.</p></a>
+      <div><img src="img/landing.webp" alt="A yellow bike repair page on a computer and a phone" width="720" height="480" loading="lazy"><h3>Shop pages</h3><p>Tap what's broken, see the price, book it. A sample for a bike shop I invented.</p></div>
     </div>
   </div>
 
