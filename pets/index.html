@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your pet in a movie</title>
+<meta name="description" content="Send two or three photos of your pet. Get a funny 20 second film with a story, a voice and music. See the first 5 seconds before you pay.">
+<meta property="og:title" content="Your pet in a movie">
+<meta property="og:description" content="Two photos in, one movie out. See the first 5 seconds before you pay.">
+<meta property="og:image" content="https://mgabr55.github.io/pets/van.webp">
+<style>
+:root{--night:#1d1230;--plum:#2f1d4d;--sun:#ffd23c;--cream:#fff8ea;--ink:#1a1022;--red:#ff4a3c}
+*{box-sizing:border-box}
+html{background:var(--night);color:var(--cream);font:400 19px/1.55 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0}
+h1,h2,h3{font-family:"Segoe UI Black","Arial Black",system-ui,Roboto,sans-serif;font-weight:900;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.7rem,8vw,5.4rem)}
+h2{font-size:clamp(1.9rem,4.6vw,3rem)}
+h3{font-size:1.35rem}
+p{margin:0;max-width:60ch}
+a{color:inherit}
+main>section{max-width:1160px;margin:0 auto;padding:64px 22px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding-top:48px!important}
+.hero p{font-size:1.25rem;margin:22px 0 30px}
+.sun{color:var(--sun)}
+.go{display:inline-block;background:var(--sun);color:var(--ink);font-weight:800;font-size:1.2rem;padding:16px 28px;border-radius:14px;text-decoration:none}
+.go:hover{background:#ffe07a}
+a:focus-visible,video:focus-visible,summary:focus-visible{outline:4px solid var(--red);outline-offset:4px}
+.small{font-size:1rem;opacity:.85}
+.stage{position:relative;padding:0 0 70px 34px}
+video{display:block;width:100%;border-radius:18px;background:#000;aspect-ratio:9/16;object-fit:cover}
+.stage video{max-width:350px;margin-left:auto}
+.snap{position:absolute;margin:0;width:44%;max-width:200px;background:var(--cream);color:var(--ink);padding:9px 9px 0;box-shadow:0 14px 30px #0009}
+.snap img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.snap figcaption{font-weight:700;font-size:.95rem;text-align:center;padding:7px 0 9px}
+.snap.one{left:0;top:13%;transform:rotate(-7deg)}
+.snap.two{left:7%;bottom:0;transform:rotate(5deg)}
+.band{background:var(--plum)}
+.band>div{max-width:1160px;margin:0 auto;padding:64px 22px}
+ol{list-style:none;margin:34px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+ol b{display:block;font:900 2.6rem/1 "Segoe UI Black","Arial Black",sans-serif;color:var(--sun);margin-bottom:10px}
+ol p{margin-top:8px}
+.films{display:grid;grid-template-columns:repeat(2,minmax(0,330px));gap:34px;margin-top:30px}
+.films h3{margin:16px 0 4px}
+.prices{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:30px}
+.ticket{background:var(--cream);color:var(--ink);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.ticket strong{font:900 3.2rem/1 "Segoe UI Black","Arial Black",sans-serif}
+.ticket ul{margin:0;padding-left:1.2em}
+.ticket .go{background:var(--night);color:var(--sun);text-align:center;margin-top:auto}
+details{border-top:2px solid #ffffff2e;padding:18px 0}
+details:last-of-type{border-bottom:2px solid #ffffff2e}
+summary{cursor:pointer;font-weight:700;font-size:1.2rem}
+details p{margin-top:10px}
+.end{text-align:center}
+.end p{margin:16px auto 28px}
+footer{text-align:center;padding:30px 22px 50px;font-size:1rem;opacity:.85}
+@media(max-width:860px){.hero,.prices{grid-template-columns:1fr}ol{grid-template-columns:1fr 1fr}.stage video{margin:0 0 0 auto;width:74%}main>section,.band>div{padding:46px 20px}}
+@media(max-width:520px){ol,.films{grid-template-columns:1fr}.films{gap:44px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+  <div>
+    <h1>Your pet.<br><span class="sun">In a movie.</span></h1>
+    <p>Send two or three photos. Get a funny 20 second film with a story, a voice and music.</p>
+    <a class="go" href="https://x.com/MohammedGabr55">Send your photos</a>
+    <p class="small" style="margin:16px 0 0">You see the first 5 seconds before you pay. Made with an AI video model, and a human who writes the joke.</p>
+  </div>
+  <div class="stage">
+    <video src="van.mp4" poster="van.webp" controls playsinline preload="none" aria-label="The film: a white cat steals a van"></video>
+    <figure class="snap one"><img src="photo-1.webp" alt="A white cat sits in a car trailer and looks annoyed" width="720" height="960"><figcaption>Photo 1</figcaption></figure>
+    <figure class="snap two"><img src="photo-2.webp" alt="The same trailer in the evening, empty" width="720" height="960"><figcaption>Photo 2</figcaption></figure>
+  </div>
+</section>
+
+<div class="band"><div>
+  <h2>How it works</h2>
+  <ol>
+    <li><b>1</b><h3>Send</h3><p>Two or three clear photos and one funny thing your pet does.</p></li>
+    <li><b>2</b><h3>Pick</h3><p>I write you two short story ideas. You choose one.</p></li>
+    <li><b>3</b><h3>Look</h3><p>You get the first 5 seconds, free. Not funny? You pay nothing.</p></li>
+    <li><b>4</b><h3>Watch</h3><p>You pay with PayPal and get the whole film as a file. It is yours to post.</p></li>
+  </ol>
+</div></div>
+
+<section>
+  <h2>Two films I made</h2>
+  <div class="films">
+    <div><video src="van.mp4" poster="van.webp" controls playsinline preload="none" aria-label="The Van took the van"></video><h3>The Van took the van</h3><p>Made from the two photos above. She is a Turkish Van.</p></div>
+    <div><video src="dog.mp4" poster="dog.webp" controls playsinline preload="none" aria-label="Why is a van chasing your dog?"></video><h3>He ate her dinner</h3><p>Same cat, and a dog who thinks everything is a game.</p></div>
+  </div>
+</section>
+
+<div class="band"><div id="price">
+  <h2>What it costs</h2>
+  <div class="prices">
+    <div class="ticket"><h3>Short film</h3><strong>$19</strong><ul><li>About 20 seconds, upright, for your phone</li><li>One pet, one of my two story ideas</li><li>Voice, music and words on the picture</li><li>One change, free</li></ul><a class="go" href="https://x.com/MohammedGabr55">I want this one</a></div>
+    <div class="ticket"><h3>Your story</h3><strong>$29</strong><ul><li>About 30 seconds</li><li>Up to two pets</li><li>Your own idea, your names, your ending</li><li>Two changes, free</li></ul><a class="go" href="https://x.com/MohammedGabr55">I want this one</a></div>
+  </div>
+</div></div>
+
+<section>
+  <h2>Good to know</h2>
+  <div style="margin-top:26px">
+    <details><summary>Will it look exactly like my pet?</summary><p>Very close in the scenes that start from your photo. In wild scenes, like driving a van, the face can change a little. That is why you see the first 5 seconds before you pay.</p></details>
+    <details><summary>How is it made?</summary><p>With an AI video model on my own computer. I write the story, choose the scenes, cut the film and make the sound. Many sites ask you to mark such videos as AI when you post them.</p></details>
+    <details><summary>What happens to my photos?</summary><p>They stay on my computer and are used only for your film. I delete them when you ask. I show your film to others only if you say yes.</p></details>
+    <details><summary>How long does it take?</summary><p>The first 5 seconds usually within two days, the whole film within two days after you say yes.</p></details>
+    <details><summary>What do you not make?</summary><p>Nothing where an animal is hurt or afraid for real, and no famous characters or songs that belong to somebody else.</p></details>
+  </div>
+</section>
+
+<section class="end">
+  <h2>So, who is the star?</h2>
+  <p>Send me a message on X with the photos. Write one line about what your pet does all day.</p>
+  <a class="go" href="https://x.com/MohammedGabr55">Send your photos</a>
+</section>
+</main>
+<footer>Made by Mohamed Gabr. <a href="https://mgabr55.github.io/">More of my work</a></footer>
+</body>
+</html>
