@@ -43,6 +43,9 @@ h2{font-size:clamp(46px,6.6vw,120px);line-height:.88;letter-spacing:-.045em;marg
 p{font-size:clamp(21px,1.75vw,30px);line-height:1.38;max-width:23em}
 .work p+p{margin-top:.8em}
 .small{font-size:clamp(18px,1.3vw,22px);color:#e6d8c6;max-width:28em}
+.work.map:nth-of-type(n){grid-template-columns:1fr;padding:4vh 0 10vh}
+.work.map .print{--turn:-1deg;width:min(100%,114vh)}
+.work.map .print img{max-height:none;width:100%}
 .go{display:flex;flex-wrap:wrap;gap:14px;margin-top:3.2vh}
 .go a{background:var(--rift);color:#fff;font-weight:800;font-size:clamp(21px,1.6vw,28px);padding:.6em .95em;text-decoration:none;transition:background .15s,transform .15s}
 .go a+a{background:var(--paper);color:var(--ink)}
@@ -155,6 +158,10 @@ a:focus-visible,video:focus-visible{outline:4px solid #ffd84d;outline-offset:4px
       <p class="small">Eclipse is a private, fan-run server for KalOnline. The game, its characters, its monsters and the older parts of the map belong to Inixsoft. The new world, its new objects and the dungeon are my work.</p>
       <div class="go"><a href="https://youtu.be/B_ApxwAaVqo">Enter the Rift</a><a href="https://youtu.be/rlqis1SBnnw">New Vision trailer</a></div>
     </div>
+  </section>
+
+  <section class="work map">
+    <figure class="print"><a href="img/map.webp"><img src="img/map.webp" alt="World map called World of Eclipse: snow in the north, green lands, a desert, a volcano and islands" width="1536" height="1024" loading="lazy"></a><figcaption>An early idea for the map, painted with an AI picture tool. Tap to see it big.</figcaption></figure>
   </section>
 
   <section class="work">
